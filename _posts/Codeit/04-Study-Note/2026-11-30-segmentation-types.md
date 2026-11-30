@@ -1,6 +1,6 @@
 ---
 title: "Segmentation : Semantic, Instance, Panoptic"
-date: 2026-11-30 17:00:00 +0900
+date: 2026-11-30 19:00:00 +0900
 categories: [Codeit, 04-Study-Note]
 tags: [codeit, segmentation, semantic-segmentation, instance-segmentation, panoptic-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: false
