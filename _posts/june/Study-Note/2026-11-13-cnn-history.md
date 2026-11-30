@@ -1,11 +1,12 @@
 ---
 title: "CNN(합성곱 신경망)의 역사와 핵심 아키텍처 정리 (LeNet부터 ConvNeXt까지)"
 date: 2026-11-13 13:45:00 +0900
-categories: [Codeit, '04-Study-Note']
-tags: [codeit, 컴퓨터비전, CNN, LeNet, AlexNet, VGGNet, GoogLeNet, ResNet, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+categories: [June, 'Study-Note']
+tags: [컴퓨터비전, CNN, LeNet, AlexNet, VGGNet, GoogLeNet, ResNet]
 math : true
 mermaid: true
 ---
+
 ### 1. CNN 발전의 핵심 질문과 전체 흐름
 
 - CNN(Convolutional Neural Network)의 역사는 **"어떻게 망을 더 깊게 쌓으면서도 연산량 폭증과 기울기 소실(Vanishing Gradient)을 막을 것인가?"**를 해결해 온 과정이다.
@@ -313,10 +314,3 @@ flowchart TB
 - **차원 축소와 연산 최적화 (`GoogLeNet`)**: **`1×1 합성곱`**으로 채널 수를 압축한 뒤 무거운 연산을 수행하고, 마지막 FC 층을 **GAP**로 대체한다.
 - **기울기 소실 해결과 초심층화 (`ResNet`)**: **`Skip Connection` ($F(x) + x$)**으로 100층 이상의 깊은 네트워크 학습을 가능하게 한다.
 - **모바일 경량화 (`MobileNet`)**: 연산을 깊이별(Depthwise)과 점별(Pointwise)로 분리해 연산량을 대폭 줄인다.
-
-&nbsp;
-
-&nbsp;
-
-\- 이 글은 Codeit 강의를 수강하며 학습한 내용을 바탕으로 개인적으로 공부한 것입니다. ([Codeit 공식 사이트](https://codeit.kr/)) -
-{: .small .text-muted .text-center }
