@@ -6,7 +6,7 @@ tags: [codeit, autoencoder, cnn, conv-transpose, sigmoid, 코드잇스프린트,
 math: true
 ---
 
-## 1. 합성곱 디코더(전치합성곱, ConvTranspose2d)
+## 1. 합성곱 디코더(전치합성곱, ConvTranspose2d) 
 - 입력값 하나에 커널을 곱해 출력의 여러 위치에 놓고, 겹치는 칸은 더해 더 큰 이미지를 만듦
 - 다음 입력값은 스트라이드(s)만큼 옆으로 옮겨 놓음, 커널이 스트라이드보다 크면 이웃 기여가 겹침
 - 패딩(p): 합성곱과 반대로 만든 출력의 바깥 테두리를 p칸씩 뺌
