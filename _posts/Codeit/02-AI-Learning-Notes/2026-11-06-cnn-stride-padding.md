@@ -6,7 +6,7 @@ tags: [codeit, cnn, stride, padding, output-size, conv2d, 코드잇스프린트,
 math: true
 ---
 
-### 1. Stride : 필터를 옮기는 간격
+### 1. Stride : 필터를 옮기는 간격 
 
 - **stride**는 필터를 한 번에 몇 칸씩 옮기는지이다. 기본값은 1이다.
 - stride는 "건너뛰며 읽는다"가 아니라 **다음 창을 놓는 위치**만 바꾼다. 창은 여전히 3×3 전체를 읽는다.
