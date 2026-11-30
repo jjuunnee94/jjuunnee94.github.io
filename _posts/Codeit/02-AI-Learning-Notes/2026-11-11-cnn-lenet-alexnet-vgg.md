@@ -1,5 +1,5 @@
 ---
-title: "CNN - 07. LeNet-5, AlexNet, VGG-16"
+title: "CNN - 08. LeNet-5, AlexNet, VGG-16"
 date: 2026-11-11 09:00:00 +0900
 categories: [Codeit, '02-AI-Learning-Notes']
 tags: [codeit, cnn, lenet, alexnet, vgg, dropout, softmax, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
