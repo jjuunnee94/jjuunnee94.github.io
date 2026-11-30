@@ -1,5 +1,5 @@
 ---
-title: "CNN - 09. 학습 루프, CrossEntropyLoss"
+title: "CNN - 10. 학습 루프, CrossEntropyLoss"
 date: 2026-11-13 09:00:00 +0900
 categories: [Codeit, '02-AI-Learning-Notes']
 tags: [codeit, cnn, crossentropyloss, 학습루프, epoch, optimizer, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
