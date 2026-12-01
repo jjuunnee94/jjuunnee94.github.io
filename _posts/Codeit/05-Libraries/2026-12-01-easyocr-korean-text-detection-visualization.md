@@ -58,14 +58,9 @@ def ocr(img: NDArray) -> tuple[NDArray, dict[str, float]]:  # 이미지 입력 �
     return img_copy, res  # 박스가 그려진 이미지와 필터링된 결과 딕셔너리 반환
 ```
 
-```text
-# 반환값(res) 예시 (실행 환경 없이 규칙으로 산출한 출력 형태)
-{'0_영수증': 0.9812, '2_합계금액': 0.8745}
-```
-
 &nbsp;
 
 &nbsp;
 
-이 글은 Codeit 강의를 수강하며 학습한 내용을 바탕으로 개인적으로 정리한 것입니다. ([Codeit 공식 사이트](https://codeit.kr/))
+이 글은 Codeit 과정에서 다룬 주제를 바탕으로, 추가 자료를 직접 찾아 학습하며 정리한 내용입니다. ([Codeit 공식 사이트](https://codeit.kr/))
 {: .small .text-muted .text-center }
