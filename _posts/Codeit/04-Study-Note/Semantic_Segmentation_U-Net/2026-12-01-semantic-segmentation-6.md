@@ -88,46 +88,6 @@ show_all_predictions(model, test_set)  # 테스트 세트 15장 전체 시각화
 * **강점 영역:** 넓은 면적을 차지하는 경기장 잔디(`Ground`), 관중석(`Audience`), 광고판(`Advertisements`)과 근거리 선수(`Team A/B`)의 실루엣과 경계를 비교적 안정적으로 분할함
 * **한계 및 오분류 영역:** 유니폼 색상이 비슷하거나 겹친 선수 경계와 픽셀 비중이 극히 작은 객체(`Ball`, 원거리 `Goal Bar`)에서 경계 뭉개짐이나 미탐지가 보임. `Referee`는 정답과 다른 클래스로 예측되는 프레임이 많았고(Test [02]~[08]), 광고판 글자 구간(Test [00], [01])에는 점 노이즈가 섞임
 
-## 3. IoU가 0인 클래스 원인 확인
-
-* `background`, `Ball`, `Referee`의 IoU가 0이라서 학습·테스트 정답의 클래스별 픽셀 비율을 확인함 (`train_set`은 증강이 적용된 상태)
-
-```python
-def class_pixel_ratio(dataset):  # 클래스별 픽셀 비율(%)을 구하는 함수
-    counts = np.zeros(num_classes)  # 클래스별 픽셀 수를 담을 칸 12개
-    for _, mask in dataset:  # 데이터셋의 (이미지, 마스크)를 하나씩 꺼냄
-        counts += np.bincount(mask.numpy().ravel(), minlength=num_classes)  # 마스크 픽셀을 한 줄로 펴서 클래스별 개수를 셈
-    return counts / counts.sum() * 100  # 전체 대비 비율(%)로 변환
-
-for name, ds in [("train", train_set), ("test", test_set)]:  # 분할별로 확인
-    ratio = class_pixel_ratio(ds)  # 클래스별 비율 계산
-    print(name, {class_names[i]: round(r, 2) for i, r in enumerate(ratio)})  # 클래스 이름: 비율(%) 출력
-```
-
-```
-train {'background': np.float64(3.67), 'Team A': np.float64(6.25), 'Team B': np.float64(7.41), 'Goalkeeper A': np.float64(1.38), 'Goalkeeper B': np.float64(0.45), 'Audience': np.float64(19.22), 'Coaches & Officials': np.float64(0.0), 'Ball': np.float64(0.14), 'Ground': np.float64(44.93), 'Advertisements': np.float64(15.28), 'Referee': np.float64(0.37), 'Goal Bar': np.float64(0.9)}
-test {'background': np.float64(0.0), 'Team A': np.float64(2.3), 'Team B': np.float64(4.42), 'Goalkeeper A': np.float64(0.41), 'Goalkeeper B': np.float64(1.0), 'Audience': np.float64(27.74), 'Coaches & Officials': np.float64(0.0), 'Ball': np.float64(0.08), 'Ground': np.float64(47.59), 'Advertisements': np.float64(14.37), 'Referee': np.float64(0.75), 'Goal Bar': np.float64(1.34)}
-```
-
-* `background`는 train 3.67%, test 0.00%임. 테스트 정답에는 배경이 없는데 학습 마스크에는 있어서, 모델이 배경을 예측하면 그 클래스의 IoU가 0이 됨
-* `Ball`(train 0.14%, test 0.08%), `Referee`(0.37%, 0.75%), `Goalkeeper B`(0.45%, 1.00%)는 픽셀 비율이 1% 안팎이거나 그보다 작음
-* `Coaches & Officials`는 train과 test 모두 소수점 둘째 자리까지 0.0%임
-
-* 학습 마스크의 배경이 증강 때문인지 확인하려고, 증강 없이(`eval_transform`) 만든 train·val 마스크의 배경 비율을 다시 계산함
-
-```python
-for name, ids in [("train", train_ids), ("val", validation_ids)]:  # 증강 없이 확인할 분할
-    ds = FootballSegmentationDataset(ids, image_index, eval_transform)  # Resize만 적용하는 변환으로 데이터셋 생성
-    print(name, "background(%):", round(class_pixel_ratio(ds)[0], 2))  # 클래스 0(background) 비율만 출력
-```
-
-```
-train background(%): 0.0
-val background(%): 0.0
-```
-
-* 증강이 없는 train·val 마스크에는 배경이 0.0%이므로, 학습 마스크의 배경 3.67%는 증강으로 생긴 것임. 이동·회전(`Affine`)으로 비게 된 가장자리가 클래스 0(배경)으로 채워진 것으로 판단함
-
 &nbsp;
 
 &nbsp;
