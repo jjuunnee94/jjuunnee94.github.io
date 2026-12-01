@@ -14,3 +14,4 @@ title: ""
 - [💻AI Learning Notes](/categories/02-ai-learning-notes)
 - [🔤Vocabulary](/categories/03-vocabulary)
 - [📝Study Note](/categories/04-study-note)
+- [📦Libraries](/categories/05-libraries)
