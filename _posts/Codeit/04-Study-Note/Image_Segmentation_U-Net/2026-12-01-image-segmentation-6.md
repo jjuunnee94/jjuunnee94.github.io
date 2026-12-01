@@ -78,7 +78,7 @@ def show_all_predictions(model, dataset):  # 이미지·정답·예측을 나란
             axes[row, col].axis("off")  # 축 숨기기
 
     plt.tight_layout()  # 간격 자동 조정
-    plt.show()  # 그림 출력
+    plt.show()  # 그림 출력 
 
 show_all_predictions(model, test_set)  # 테스트 세트 15장 전체 시각화
 ```
