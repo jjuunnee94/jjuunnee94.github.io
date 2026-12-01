@@ -83,7 +83,7 @@ def show_all_predictions(model, dataset):  # 이미지·정답·예측을 나란
 show_all_predictions(model, test_set)  # 테스트 세트 15장 전체 시각화
 ```
 
-![50 Epoch 모델의 테스트 15장 예측 결과 (원본 / 정답 / 예측)](/assets/04-Study-Note/12-01-image-segmentation_test_50.png)
+![50 Epoch 모델의 테스트 15장 예측 결과 (원본 / 정답 / 예측)](/assets/mission/12-01-image-segmentation-6_test_50.png)
 
 * **강점 영역:** 넓은 면적을 차지하는 경기장 잔디(`Ground`), 관중석(`Audience`), 광고판(`Advertisements`)과 근거리 선수(`Team A/B`)의 실루엣과 경계를 비교적 안정적으로 분할함
 * **한계 및 오분류 영역:** 유니폼 색상이 비슷하거나 겹친 선수 경계와 픽셀 비중이 극히 작은 객체(`Ball`, 원거리 `Goal Bar`)에서 경계 뭉개짐이나 미탐지가 보임. `Referee`는 정답과 다른 클래스로 예측되는 프레임이 많았고(Test [02]~[08]), 광고판 글자 구간(Test [00], [01])에는 점 노이즈가 섞임
