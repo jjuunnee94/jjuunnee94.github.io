@@ -1,8 +1,8 @@
 ---
-title: "Image Segmentation - 02. 전처리와 Dataset 구축"
+title: "Semantic Segmentation - 02. 전처리와 Dataset 구축"
 date: 2026-12-01 10:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission8, image-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission8, semantic-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. 입력 해상도, 증강, 마스크 생성 함수

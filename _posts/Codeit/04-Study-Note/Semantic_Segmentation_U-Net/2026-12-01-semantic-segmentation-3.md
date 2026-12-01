@@ -1,8 +1,8 @@
 ---
-title: "Image Segmentation - 03. U-Net 구현"
+title: "Semantic Segmentation - 03. U-Net 구현"
 date: 2026-12-01 10:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission8, image-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission8, semantic-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. U-Net 모델 정의

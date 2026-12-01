@@ -1,8 +1,8 @@
 ---
-title: "Image Segmentation - 01. 환경 설정과 데이터 탐색"
+title: "Semantic Segmentation - 01. 환경 설정과 데이터 탐색"
 date: 2026-12-01 10:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission8, image-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission8, semantic-segmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. 라이브러리 임포트와 device 설정
