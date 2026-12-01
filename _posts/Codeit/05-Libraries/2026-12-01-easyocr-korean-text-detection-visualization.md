@@ -28,6 +28,7 @@ math: false
 - ⚠️[주의] `easyocr.Reader()`는 호출할 때마다 무거운 모델 가중치를 불러오므로, 함수 내부가 아닌 **함수 외부(전역)에서 한 번만 초기화**해야 한다.
 
 ## 3. 💻 [코드]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jjuunnee94/jjuunnee94.github.io/blob/main/notebooks/easyocr.ipynb)
 
 ```python
 import cv2  # 이미지에 바운딩 박스를 그리기 위한 OpenCV 라이브러리
