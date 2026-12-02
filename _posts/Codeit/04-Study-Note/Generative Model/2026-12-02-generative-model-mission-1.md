@@ -2,7 +2,7 @@
 title: "CGAN 01. 환경 설정과 데이터 로드"
 date: 2026-12-02 12:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission9, cgan, fashionmnist, pytorch, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission9, generative-model, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. 라이브러리와 device 설정

@@ -2,7 +2,7 @@
 title: "CGAN 04. 손실 함수 설정과 학습"
 date: 2026-12-02 15:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission9, cgan, fashionmnist, pytorch, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission9, generative-model, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. 하이퍼파라미터, 손실 함수, 옵티마이저

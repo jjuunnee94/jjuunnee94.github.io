@@ -2,7 +2,7 @@
 title: "CGAN 03. Discriminator 구현"
 date: 2026-12-02 14:00:00 +0900
 categories: [Codeit, 04-Study-Note]
-tags: [codeit, mission9, cgan, fashionmnist, pytorch, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, mission9, generative-model, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
 
 ## 1. Discriminator 클래스
