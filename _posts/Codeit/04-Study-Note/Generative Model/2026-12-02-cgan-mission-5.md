@@ -6,7 +6,6 @@ tags: [codeit, mission9, cgan, fashionmnist, pytorch, 코드잇스프린트, AI,
 ---
 
 ## 1. 에폭별 손실 그래프
-- 04편에서 기록한 `d_losses`, `g_losses`를 한 그래프에 그림
 
 ```python
 plt.figure(figsize=(10, 4))
