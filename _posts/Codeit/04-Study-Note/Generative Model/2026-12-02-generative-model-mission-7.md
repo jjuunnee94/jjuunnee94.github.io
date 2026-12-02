@@ -1,6 +1,6 @@
 ---
 title: "CGAN 07. 재학습 후 클래스별 생성 결과"
-date: 2026-12-03 17:00:00 +0900
+date: 2026-12-02 18:00:00 +0900
 categories: [Codeit, 04-Study-Note]
 tags: [codeit, mission9, generative-model, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 ---
