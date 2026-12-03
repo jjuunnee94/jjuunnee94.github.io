@@ -21,6 +21,8 @@ plt.grid(True, alpha=0.3)
 plt.show()
 ```
 
+![에폭별 손실 그래프)](/assets/mission/2026-12-02-cgan-mission-5_graph.png)
+
 - 5에폭 안에서 모양이 잡힌 뒤, 두 곡선 모두 거의 평평하게 이어짐
 - 손실만 보면 안정적으로 수렴한 것처럼 보임
 
@@ -56,6 +58,8 @@ for row in range(n_samples):
 plt.tight_layout()
 plt.show()
 ```
+
+![클래스별 생성 이미지)](/assets/mission/2026-12-02-cgan-mission-5_output.png)
 
 - 레이블 순서대로 T-shirt/top부터 Ankle boot까지 클래스별 이미지가 생성됨
 - 의류 모양은 나오지만 배경에 하얀 얼룩이 있고 경계선이 흐릿함
