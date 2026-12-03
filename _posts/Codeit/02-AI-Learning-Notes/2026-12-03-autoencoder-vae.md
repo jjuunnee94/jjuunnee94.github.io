@@ -6,7 +6,7 @@ tags: [codeit, autoencoder, vae, kl-divergence, reparameterization, 코드잇스
 math: true
 ---
 
-## 1. VAE(변분 오토인코더)
+## 1. VAE(변분 오토인코더) 
 - 일반 AE는 인코더가 z를 직접 정하고, VAE는 인코더가 평균(μ)과 표준편차(σ)를 내놓아 정해진 규칙(분포)에서 z를 뽑음
 - 평균(μ): 뽑히는 값의 중심, 표준편차(σ): 흩어지는 정도, 잠재 좌표마다 두 값이 있음
 - 입력이 같아도 뽑힌 z가 달라져 복원이 조금씩 달라짐
