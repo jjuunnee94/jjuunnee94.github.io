@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 04. 필터링과 잡음 제거"
-date: 2026-12-07 09:00:00 +0900
+title: "Computer Vision - 04. 필터링과 잡음 제거"
+date: 2026-12-04 18:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, filter, gaussian-blur, median-filter, sharpening, opencv, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

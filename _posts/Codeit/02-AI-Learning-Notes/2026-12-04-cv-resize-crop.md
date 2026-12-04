@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 07. 크기 바꾸기와 자르기"
-date: 2026-12-10 09:00:00 +0900
+title: "Computer Vision - 07. 크기 바꾸기와 자르기"
+date: 2026-12-04 21:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, resize, interpolation, crop, torchvision, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

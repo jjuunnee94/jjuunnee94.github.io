@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 05. 경계 검출"
-date: 2026-12-08 09:00:00 +0900
+title: "Computer Vision - 05. 경계 검출"
+date: 2026-12-04 19:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, edge-detection, sobel, canny, opencv, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

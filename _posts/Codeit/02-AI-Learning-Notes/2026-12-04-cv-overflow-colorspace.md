@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 02. uint8 오버플로와 색공간"
-date: 2026-12-05 09:00:00 +0900
+title: "Computer Vision - 02. uint8 오버플로와 색공간"
+date: 2026-12-04 16:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, uint8, color-space, hsv, opencv, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

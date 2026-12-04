@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 08. 라벨 함께 바꾸기"
-date: 2026-12-11 09:00:00 +0900
+title: "Computer Vision - 08. 라벨 함께 바꾸기"
+date: 2026-12-04 22:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, bounding-box, mask, tv-tensors, torchvision, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

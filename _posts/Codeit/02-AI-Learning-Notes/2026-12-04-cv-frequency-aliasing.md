@@ -1,6 +1,6 @@
 ---
-title: "컴퓨터 비전 - 06. 주파수 도메인과 에일리어싱"
-date: 2026-12-09 09:00:00 +0900
+title: "Computer Vision - 06. 주파수 도메인과 에일리어싱"
+date: 2026-12-04 20:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, frequency, aliasing, low-pass, high-pass, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
