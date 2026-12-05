@@ -1,6 +1,6 @@
 ---
 title: "Computer Vision - 10. 데이터 증강"
-date: 2026-12-05 08:00:00 +0900
+date: 2026-12-05 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, cv, computer-vision, data-augmentation, overfitting, torchvision, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
