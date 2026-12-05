@@ -1,6 +1,6 @@
 ---
 title: "Image Classification - 05. CAM"
-date: 2026-12-18 09:00:00 +0900
+date: 2026-12-05 14:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, image-classification, cam, xai, gap, explainable-ai, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

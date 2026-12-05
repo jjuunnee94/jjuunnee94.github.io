@@ -1,6 +1,6 @@
 ---
 title: "Image Classification - 04. ResNet과 CNN 타임라인"
-date: 2026-12-17 09:00:00 +0900
+date: 2026-12-05 13:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, image-classification, resnet, residual, skip-connection, bottleneck, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

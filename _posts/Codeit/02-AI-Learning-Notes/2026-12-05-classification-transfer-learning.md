@@ -1,6 +1,6 @@
 ---
 title: "Image Classification - 01. 사전 학습된 모델과 전이학습"
-date: 2026-12-14 09:00:00 +0900
+date: 2026-12-05 10:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, image-classification, transfer-learning, pretrained, resnet, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
