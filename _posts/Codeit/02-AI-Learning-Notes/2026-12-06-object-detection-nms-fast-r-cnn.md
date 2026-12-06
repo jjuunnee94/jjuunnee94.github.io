@@ -1,6 +1,6 @@
 ---
 title: "Object Detection - 05. NMS와 Fast R-CNN"
-date: 2026-12-24 09:00:00 +0900
+date: 2026-12-06 13:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, object-detection, nms, fast-r-cnn, roi-pooling, smooth-l1, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

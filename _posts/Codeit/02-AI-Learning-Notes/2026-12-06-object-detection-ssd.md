@@ -1,6 +1,6 @@
 ---
 title: "Object Detection - 08. SSD"
-date: 2026-12-27 09:00:00 +0900
+date: 2026-12-06 16:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, object-detection, ssd, default-box, multi-scale, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

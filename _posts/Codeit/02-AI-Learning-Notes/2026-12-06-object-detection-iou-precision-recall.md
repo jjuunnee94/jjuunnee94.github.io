@@ -1,6 +1,6 @@
 ---
 title: "Object Detection - 02. IoU, 정밀도와 재현율"
-date: 2026-12-21 09:00:00 +0900
+date: 2026-12-06 10:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, object-detection, iou, precision, recall, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
