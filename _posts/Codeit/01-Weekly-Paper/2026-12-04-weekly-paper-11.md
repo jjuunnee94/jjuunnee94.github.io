@@ -10,7 +10,7 @@ math: true
 
 ---
 
-## 1. 발생한 문제: 모드 붕괴 (Mode Collapse)
+## 1. 발생한 문제: 모드 붕괴 (Mode Collapse) 
 
 **모드 붕괴(Mode Collapse)** 현상이 발생한 것입니다.
 
