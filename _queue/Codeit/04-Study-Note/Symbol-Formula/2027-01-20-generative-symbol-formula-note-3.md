@@ -1,6 +1,6 @@
 ---
 title: "Generative Model 기호 및 공식 정리 3"
-date: 2027-01-01 09:00:00 +0900
+date: 2027-01-20 09:00:00 +0900
 categories: [Codeit, 04-Study-Note]
 tags: [codeit, generative-model, symbol, formula, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
