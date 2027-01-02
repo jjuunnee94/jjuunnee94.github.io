@@ -1,6 +1,6 @@
 ---
-title: "Segmentation - 07. FCN 스킵 연결과 손실"
-date: 2026-12-13 18:00:00 +0900
+title: "Segmentation - 11. FCN 스킵 연결과 손실"
+date: 2026-12-13 17:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, fcn, skip-connection, cross-entropy, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
@@ -43,7 +43,6 @@ $$ E=-\frac{1}{N}\sum_{n=1}^{N}\sum_{c=1}^{C}y_{n,c}\log\hat{y}_{n,c} $$
 
 - 장점: 픽셀 단위 End-to-End 학습, VGG·ResNet 같은 다양한 네트워크와 결합 용이, 스킵 연결로 경계 복원 능력 향상
 - 단점: 단순한 업샘플링 방식 때문에 세밀한 경계 복원에 한계, 복잡한 객체가 많은 장면에서 성능 저하
-
 
 &nbsp;
 

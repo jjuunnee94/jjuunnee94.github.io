@@ -1,6 +1,6 @@
 ---
-title: "Segmentation - 06. FCN 구조"
-date: 2026-12-13 17:00:00 +0900
+title: "Segmentation - 10. FCN 구조"
+date: 2026-12-13 16:30:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, fcn, convolutionalization, heatmap, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

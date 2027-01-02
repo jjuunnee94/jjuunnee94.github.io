@@ -1,5 +1,5 @@
 ---
-title: "Segmentation - 03. Semantic Segmentation 기본 아이디어"
+title: "Segmentation - 05. Semantic Segmentation 기본 아이디어"
 date: 2026-12-13 14:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, semantic-segmentation, encoder-decoder, downsampling, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
@@ -18,7 +18,7 @@ math: true
 - **픽셀만 보고 분류**: 한 픽셀의 색만으로는 클래스를 알 수 없다 → 주변 맥락이 필요
 - **패치(Patch)로 분류**: 타깃 픽셀 주변의 작은 조각을 잘라 소규모 CNN에 넣고, 중앙 픽셀의 클래스를 예측
 - 맥락 정보를 함께 보려고 CNN을 쓴다
-- 단점: 픽셀마다 CNN을 한 번씩 돌려서 이웃한 패치끼리 같은 칸을 반복 계산한다 → 이미지 전체를 한 번에 처리하는 방식이 필요 (FCN, 06편)
+- 단점: 픽셀마다 CNN을 한 번씩 돌려서 이웃한 패치끼리 같은 칸을 반복 계산한다 → 이미지 전체를 한 번에 처리하는 방식이 필요 (FCN, 10편)
 
 📍[예시] $5 \times 5$ 패치를 한 칸 옆으로 옮길 때
 

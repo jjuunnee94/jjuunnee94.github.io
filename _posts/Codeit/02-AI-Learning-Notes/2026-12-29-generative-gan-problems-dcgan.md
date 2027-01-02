@@ -1,8 +1,8 @@
 ---
-title: "Generative Model - 06. GAN 학습 문제와 DCGAN"
+title: "Generative Model - 11. GAN 학습 문제와 DCGAN"
 date: 2026-12-29 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
-tags: [codeit, generative-model, gan, dcgan, mode-collapse, interpolation, latent-space, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
+tags: [codeit, generative-model, gan, dcgan, mode-collapse, batch-normalization, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
 ---
 
@@ -16,7 +16,7 @@ math: true
 | 손실 확인 어려움 | 손실값만으로 좋아졌는지 알 수 없음 | 눈으로 보고 판단(주관적) |
 
 - 모드 붕괴 예시: CIFAR-10에서 개 이미지만 계속 생성. 이때 손실은 정상처럼 보임
-- 그래서 손실과 별개로 FID 같은 평가 지표가 필요 (08편)
+- 그래서 손실과 별개로 FID 같은 평가 지표가 필요 (14편)
 
 ## 2. DCGAN
 - 합성곱(CNN)으로 GAN 학습을 안정화한 구조. 아래 규칙을 따름
@@ -32,27 +32,7 @@ math: true
 - tanh를 쓰는 이유: 출력을 −1~1로 제한해 정규화한 데이터의 픽셀 범위와 맞추기 위해
 - 판별자는 입력층을 평평하게 펴서 시그모이드 출력 하나로 진짜/가짜 판단
 
-## 3. 잠재 공간 보간
-- 잡음이 비슷하면 얼굴도 비슷함 → 두 잡음 사이를 일정 간격으로 이으면 얼굴이 천천히 변함 (모델이 의미 있는 표현을 배웠다는 증거)
-
-| 이름 | 말로 푼 식 | 기호 식 |
-|:---:|:---:|:---:|
-| 선형 보간 | (1−비율)×시작 잡음 + 비율×끝 잡음 | $z=(1-t)\,z_a+t\,z_b$ |
-
-- 📍[예시] $z_a=[1.0,-2.0]$, $z_b=[3.0,2.0]$ 5단계
-
-| 보간 비율 $t$ | 첫째 칸 계산 | 둘째 칸 계산 | 결과 |
-|:---:|:---:|:---:|:---:|
-| 0 | $1\cdot1+0\cdot3$ | $1\cdot(-2)+0\cdot2$ | **[1.0, −2.0]** |
-| 0.25 | $0.75\cdot1+0.25\cdot3$ | $0.75\cdot(-2)+0.25\cdot2$ | **[1.5, −1.0]** |
-| 0.5 | $0.5\cdot1+0.5\cdot3$ | $0.5\cdot(-2)+0.5\cdot2$ | **[2.0, 0.0]** |
-| 0.75 | $0.25\cdot1+0.75\cdot3$ | $0.25\cdot(-2)+0.75\cdot2$ | **[2.5, 1.0]** |
-| 1 | $0\cdot1+1\cdot3$ | $0\cdot(-2)+1\cdot2$ | **[3.0, 2.0]** |
-
-- 처음 항에는 $1-t$, 끝 항에는 $t$를 곱한 뒤 **두 항을 모두 더함**
-- $t=0$은 $z_a$, $t=1$은 $z_b$
-
-## 4. 💻 [코드]
+## 3. 💻 [코드]
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jjuunnee94/jjuunnee94.github.io/blob/main/notebooks/gan_cgan_practice.ipynb)
 
 ```python
@@ -75,15 +55,12 @@ class FaceGenerator(nn.Module):                                        # DCGAN �
     def forward(self, z):
         return self.model(z)                                           # 잡음 → 이미지
 
-ts = torch.linspace(0, 1, 8).view(-1, 1, 1, 1)                         # 보간 비율 8개를 (8,1,1,1) 모양으로
-z_line = z_a * (1 - ts) + z_b * ts                                     # 두 잡음 사이를 8단계로 잇기
-print(tuple(z_line.shape))                                             # 잡음 모양 확인
-with torch.no_grad():                                                  # 기울기 계산 끄기
-    imgs = G_face(z_line.to(device)).cpu()                             # 생성한 뒤 CPU 텐서로
+z = torch.randn(2, LATENT_DIM, 1, 1)                                   # 잡음 2개
+print(tuple(FaceGenerator()(z).shape))                                 # 생성자 출력 모양
 ```
 
 ```
-(8, 100, 1, 1)
+(2, 3, 64, 64)
 ```
 
 &nbsp;

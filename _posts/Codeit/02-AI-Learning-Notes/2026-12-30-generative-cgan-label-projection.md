@@ -1,5 +1,5 @@
 ---
-title: "Generative Model - 07. cGAN: 라벨 임베딩과 Projection 판별자"
+title: "Generative Model - 13. cGAN: 라벨 임베딩과 Projection 판별자"
 date: 2026-12-30 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, generative-model, cgan, conditional-gan, embedding, projection-discriminator, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
@@ -10,7 +10,7 @@ math: true
 - cGAN(조건부 GAN): 생성자와 판별자 **둘 다에 조건 정보($y$)**를 함께 입력. MNIST에서는 숫자 라벨 0~9
 - 생성자 $G(z,y)$: "숫자 3을 그려라" → 조건에 맞는 가짜 이미지
 - 판별자 $D(x,y)$: "진짜이면서 이 라벨에 맞는가"를 판단
-- 05편의 GAN은 잡음만 받아 어떤 숫자가 나올지 정할 수 없었음 → 라벨을 넣어 해결
+- 09편의 GAN은 잡음만 받아 어떤 숫자가 나올지 정할 수 없었음 → 라벨을 넣어 해결
 
 | 이름 | 말로 푼 식 | 기호 식 |
 |:---:|:---:|:---:|
