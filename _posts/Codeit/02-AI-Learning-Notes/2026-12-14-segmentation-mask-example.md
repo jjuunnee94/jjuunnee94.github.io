@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 02. Semantic과 Instance 마스크 예시"
-date: 2026-12-13 12:30:00 +0900
+date: 2026-12-14 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, mask, semantic-segmentation, instance-segmentation, panoptic, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

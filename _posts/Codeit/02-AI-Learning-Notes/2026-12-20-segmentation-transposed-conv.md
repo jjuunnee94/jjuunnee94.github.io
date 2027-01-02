@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 08. 전치 합성곱"
-date: 2026-12-13 15:30:00 +0900
+date: 2026-12-20 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, transposed-convolution, upsampling, convtranspose2d, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

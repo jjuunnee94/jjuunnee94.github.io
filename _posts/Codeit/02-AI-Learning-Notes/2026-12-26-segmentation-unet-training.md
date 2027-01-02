@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 14. U-Net의 Overlap-tile과 데이터 증강"
-date: 2026-12-13 18:30:00 +0900
+date: 2026-12-26 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, unet, overlap-tile, mirroring, augmentation, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 06. 업샘플링과 위치를 이용한 3가지 방법"
-date: 2026-12-13 14:30:00 +0900
+date: 2026-12-18 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, upsampling, nearest-neighbor, unpooling, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

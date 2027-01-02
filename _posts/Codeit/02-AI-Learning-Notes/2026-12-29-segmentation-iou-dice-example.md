@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 17. IoU와 Dice 계산 예시"
-date: 2026-12-13 20:00:00 +0900
+date: 2026-12-29 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, iou, dice, miou, pixel-accuracy, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

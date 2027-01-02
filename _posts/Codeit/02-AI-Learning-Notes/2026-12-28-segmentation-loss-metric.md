@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 16. 손실과 평가 지표, IoU와 Dice"
-date: 2026-12-13 19:30:00 +0900
+date: 2026-12-28 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, loss, metric, iou, dice, miou, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

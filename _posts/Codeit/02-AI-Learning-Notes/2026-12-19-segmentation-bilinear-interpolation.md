@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 07. 선형 보간과 이중 선형 보간"
-date: 2026-12-13 15:00:00 +0900
+date: 2026-12-19 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, upsampling, interpolation, bilinear, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true

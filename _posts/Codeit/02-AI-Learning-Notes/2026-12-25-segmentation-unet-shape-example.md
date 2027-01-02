@@ -1,6 +1,6 @@
 ---
 title: "Segmentation - 13. U-Net 크기와 채널 계산"
-date: 2026-12-13 18:00:00 +0900
+date: 2026-12-25 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, segmentation, unet, feature-map, crop, skip-connection, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
