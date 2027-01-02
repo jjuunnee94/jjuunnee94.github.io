@@ -1,5 +1,5 @@
 ---
-title: "Generative Model - 10. Pix2Pix의 U-Net 생성자와 PatchGAN"
+title: "Generative Model - 18. Pix2Pix의 U-Net 생성자와 PatchGAN"
 date: 2027-01-02 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, generative-model, pix2pix, unet, skip-connection, patchgan, discriminator, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]

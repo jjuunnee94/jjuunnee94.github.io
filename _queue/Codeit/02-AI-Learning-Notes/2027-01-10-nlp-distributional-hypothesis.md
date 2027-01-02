@@ -1,6 +1,6 @@
 ---
-title: "NLP - 05. 분포 가설과 슬라이딩 윈도우"
-date: 2027-01-07 09:00:00 +0900
+title: "NLP - 08. 분포 가설과 슬라이딩 윈도우"
+date: 2027-01-10 09:00:00 +0900
 categories: [Codeit, 02-AI-Learning-Notes]
 tags: [codeit, nlp, word2vec, distributional-hypothesis, self-supervised-learning, 코드잇스프린트, AI, AI부트캠프, AI엔지니어, AI엔지니어취업]
 math: true
